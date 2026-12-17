@@ -2,7 +2,7 @@
 
 This directory contains domain indicators associated with SUOMIRAT, a Rust backdoor distributed through ClickFix lures via KongTuke.
 
-The indicators support the Elastic Security Labs research article [SuomiRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities](https://www.elastic.co/security-labs/threat-command/suomirat-backdoor-kongtuke).
+The indicators support the Elastic Security Labs research article [SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities](https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor–clickfix-kongtuke).
 
 ## Files
 
